@@ -25,4 +25,5 @@ In summary, Dynamics 365 for Marketing empowers businesses to:
 * Measure customer engagement to build brand loyalty.
 * Ensure a positive Return on Investment (ROI).
 * Seek guidance from [Microsoft Dynamics 365 consultants](https://www.alphabold.com/microsoft-dynamics-365-partner/) for optimal utilization of the software.
+
 With these insights, you can steer your marketing campaigns toward success and achieve a competitive edge in your industry.
